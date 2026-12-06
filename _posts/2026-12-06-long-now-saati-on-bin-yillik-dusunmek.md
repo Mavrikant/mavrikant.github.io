@@ -10,7 +10,7 @@ categories: [muhendislik]
 tags: [sistem-muhendisligi, yazilim-muhendisligi]
 ---
 
-Batı Teksas'ta, Sierra Diablo dağlarının içine oyulmuş bir kuyuda yaklaşık 150 metre yüksekliğinde bir saat kuruluyor. Yılda bir kez tık diyecek, yüzyıl kolu yüz yılda bir ilerleyecek, guguk kuşu bin yılda bir çıkacak. Tasarım ömrü 10.000 yıl. Bu ölçüyü biraz yerine oturtmak için: bugünden 10.000 yıl geriye gittiğimizde tarımın yeni başladığı, yazının henüz icat edilmediği bir dünyaya varıyoruz.
+Batı Teksas'ta, Sierra Diablo dağlarının içine oyulmuş yaklaşık 150 metre derinliğinde bir kuyuya dev bir mekanik saat kuruluyor. Fikir sahibinin ilk tarifiyle: yılda bir kez tık diyecek, yüzyıl kolu yüz yılda bir ilerleyecek, guguk kuşu bin yılda bir çıkacak. Tasarım ömrü 10.000 yıl. Bu ölçüyü biraz yerine oturtmak için: bugünden 10.000 yıl geriye gittiğimizde tarımın yeni başladığı, yazının henüz icat edilmediği bir dünyaya varıyoruz.
 
 Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düşünceyi vakfın kurucularından Stewart Brand 1999'da yayımlanan *The Clock of the Long Now: Time and Responsibility* kitabında anlatıyor. Bu yazıda önce saatin kendisini özetliyorum, ardından kitabın ana fikirlerini ve vakfın yıllardır üzerinde çalıştığı konuları ele alıyorum. Son bölümde de asıl soruya geliyorum: ömrü bizden uzun olan problemlerle nasıl baş edilir ve bundan mühendisliğe ne kalır?
 
@@ -18,11 +18,11 @@ Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düş�
 
 ## Saat Fikri
 
-Fikir, paralel bilgisayarların öncülerinden Danny Hillis'e ait. Hillis 1995'te yazdığı kısa bir denemede çocukluğundan beri "2000 yılı"nın geleceğin sınırı olarak kullanıldığını, kendisi yaşlandıkça o sınırın hiç ilerlemediğini, yani geleceğin her yıl bir yıl kısaldığını anlatır. Buna karşı önerdiği şey bir fikir kitabı ya da manifesto değil, bir makinedir: insanı kendi ömrünün ötesini düşünmeye zorlayacak kadar yavaş ve uzun ömürlü bir saat.
+Fikir, paralel bilgisayarların öncülerinden Danny Hillis'e ait. Hillis 1995'te yazdığı kısa bir denemede çocukluğundan beri geleceğin hep binyıl dönümünde bittiğini, kendisi yaşlandıkça o sınırın hiç ilerlemediğini, yani geleceğin hayatı boyunca her yıl bir yıl kısaldığını anlatır. Buna karşı önerdiği şey bir fikir kitabı ya da manifesto değil, bir makinedir: insanı kendi ömrünün ötesini düşünmeye zorlayacak kadar yavaş ve uzun ömürlü bir saat.
 
-1996'da Hillis, Stewart Brand, müzisyen Brian Eno, Kevin Kelly ve birkaç kişi daha bu fikrin etrafında bir vakıf kurdu. "Long Now" adını Eno koydu. New York'a taşındığında insanların "burası" derken bulundukları odayı, "şimdi" derken de son beş dakikayı kastettiğini fark etmiş, bunun karşısına "Büyük Burası ve Uzun Şimdi" (*Big Here and Long Now*) ifadesini koymuştu.
+1996'da Hillis, Stewart Brand, müzisyen Brian Eno, Kevin Kelly ve birkaç kişi daha bu fikrin etrafında bir vakıf kurdu. "Long Now" adını Eno koydu. 1978'de New York'a taşındığında insanların "burası" derken kendi dört duvarının içini kastettiğini, kimsenin de iki yıl sonrasını düşünecek vakti olmadığını fark etmiş, buna "Küçük Burası" ve "Kısa Şimdi" adını vermişti. Karşısına koyduğu ifade "Büyük Burası ve Uzun Şimdi" (*The Big Here and Long Now*) oldu.
 
-Neden 10.000 yıl? Çünkü son buzul çağının bitişinden bu yana geçen süre, yani uygarlığın bugüne kadarki yaşı aşağı yukarı bu kadar. Vakıf "şimdi"yi geriye doğru 10.000, ileriye doğru 10.000 yıl olarak tanımlıyor ve yılları beş haneli yazıyor: 02026. Baştaki sıfır, sekiz bin yıl sonra karşılaşılacak Y10K problemine karşı konmuş bir hatırlatma. Y2K için milyarlarca dolar harcamış bir meslekten gelenler olarak bu espriye hakkını vermek gerek.
+Neden 10.000 yıl? Çünkü uygarlığın bugüne kadarki yaşı aşağı yukarı bu kadar; saat, uygarlığın geçmişine eşit uzunlukta bir geleceği ölçecek. Vakıf yılları da beş haneli yazıyor: 02026. Baştaki sıfır, sekiz bin yıl sonra karşılaşılacak Y10K problemine karşı konmuş bir hatırlatma. Y2K için milyarlarca dolar harcamış bir meslekten gelenler olarak bu espriye hakkını vermek gerek.
 
 ### On bin yıl için tasarım gereksinimleri
 
@@ -33,18 +33,18 @@ Hillis saati tasarlarken beş ilke koyar. Liste, bir sistem gereksinim doküman�
 | **Uzun ömür** (*longevity*) | Makul bakımla 10.000 yıl doğru çalışmalı | Paslanmaz çelik, titanyum, yağ gerektirmeyen seramik rulmanlar |
 | **Bakım yapılabilirlik** (*maintainability*) | Bronz Çağı teknolojisiyle bile onarılabilmeli | Elle sökülüp takılabilen, elle yeniden üretilebilen parçalar |
 | **Şeffaflık** (*transparency*) | Nasıl çalıştığı durup bakarak anlaşılabilmeli | Kapalı kutu yok, elektronik yok, bütün mekanizma açıkta |
-| **Evrilebilirlik** (*evolvability*) | Zaman içinde iyileştirilebilmeli | Gelecek kuşaklara bırakılmış boş odalar ve arayüzler |
+| **Evrilebilirlik** (*evolvability*) | Zaman içinde iyileştirilebilmeli | İçeriği sonradan belirlenecek nişler ve göstergeler |
 | **Ölçeklenebilirlik** (*scalability*) | Masa üstü boyutunda da dağ boyutunda da yapılabilmeli | Önce prototipler, sonra tam ölçekli saat |
 
-Bu ilkelerin tasarıma etkisi çok somut. Saatte elektronik yok, çünkü on bin yıl sonra onu anlayacak ve onaracak birinin elinde bugünün yarı iletken tedarik zinciri olmayacak. Zamanı tutan şey bir sarkaç, saymayı yapan ise Hillis'in tasarladığı mekanik bir ikili bilgisayar: dişli ve pimlerden oluşan bir seri toplayıcı. Sarkaç ne kadar iyi olursa olsun binlerce yılda kayacağı için saat kendini güneşe göre düzeltiyor. Güneşli günlerde öğle vakti dağın tepesindeki pencereden giren güneş ışığı bir mekanizmayı tetikliyor ve saati güneş öğlesine eşitliyor. Bir tür mekanik NTP.
+Bu ilkelerin tasarıma etkisi çok somut. Saatte elektronik yok, çünkü on bin yıl sonra onu anlayacak ve onaracak birinin elinde bugünün yarı iletken tedarik zinciri olmayacak. Zamanı tutan şey on saniyede bir salınan titanyum bir sarkaç, saymayı yapan ise Hillis'in tasarladığı mekanik bir ikili bilgisayar: dişli ve pimlerden oluşan bir seri toplayıcı. Sarkaç ne kadar iyi olursa olsun binlerce yılda kayacağı için saat kendini güneşe göre düzeltiyor. Yaz gündönümü civarında öğle vakti kuyudan aşağı inen güneş ışığı bir mekanizmayı tetikliyor ve saati güneş öğlesine eşitliyor. Bir tür mekanik NTP.
 
 Enerji iki kaynaktan geliyor. Zaman tutma kısmı gündüz ile gece arasındaki sıcaklık farkından besleniyor, yani kimse gelmese de saat saymaya devam ediyor. Kadranı güncellemek ve çanları çaldırmak ise ziyaretçinin işi: saati kuran kişi, kadranın son ziyaretçinin bıraktığı tarihten bugüne doğru ilerlediğini izliyor. Saat zamanı her durumda biliyor ama yalnızca biri sorduğunda gösteriyor.
 
-Çanların hikâyesi de güzel. Brian Eno on çan için bir sıralama algoritması yazdı. On çan 10! = 3.628.800 farklı sırayla çalınabilir; 10.000 yılda ise yaklaşık 3,65 milyon gün var. Yani saat, ömrü boyunca her gün farklı bir melodi çalabiliyor ve hiçbirini tekrar etmiyor.
+Çanların hikâyesi de güzel. Brian Eno, Hillis ile birlikte on çan için bir sıralama algoritması geliştirdi. On çan 10! = 3.628.800 farklı sırayla çalınabilir; 10.000 yılda ise yaklaşık 3,65 milyon gün var. Vakfın verdiği rakam 3,5 milyondan fazla benzersiz dizi; yani saat 10.000 yıl boyunca her gün farklı bir melodi çalabiliyor ve hiçbirini tekrar etmiyor.
 
-Evrilebilirlik ilkesinin en sevdiğim uygulaması yıldönümü odaları. Saatin yanında 1, 10, 100, 1.000 ve 10.000 yıllık yıldönümleri için beş oda oyulmuş. Kurucular yalnızca ilk ikisini dolduruyor. Diğerlerinin içine ne konacağı, o yıldönümlerini görecek olanlara bırakılmış.
+Evrilebilirlik ilkesinin izleri de mekânda görülüyor. Ana mağaranın yanında, zamana dair işaretlerin biriktirileceği bir dizi küçük niş oyulmuş; vakıf içeriklerinin sürpriz olacağını söylemekle yetiniyor. Saatin yıldönümü göstergeleri de var: ikinci prototip, yıllık yıldönümü göstergesi olarak tasarlanan bir gezegen modeliydi (*orrery*).
 
-İlk prototip 31 Aralık 1999'da tamamlandı ve gece yarısı yeni binyıl için iki kez çaldı; bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saat Jeff Bezos'un arazisinde ve onun finansmanıyla inşa ediliyor; dağın içindeki kurulum 2018'de başladı.
+İlk prototip 31 Aralık 1999'da çalışmaya başladı; gece yarısı tarih göstergesi 01999'dan 02000'e döndü ve çan iki kez çaldı. Bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saat Jeff Bezos'un arazisinde ve onun finansmanıyla inşa ediliyor. Kuyunun kazısı 2011'de tamamlandı, ilk büyük parçalar 2018'de yeraltında monte edildi, çanlar ilk kez 2022'de çaldı ve saat 2025 yaz gündönümünde kendini ilk kez güneşe göre ayarladı. 2026 itibarıyla devreye alma çalışmaları sürüyor.
 
 ## Kitabın Ana Fikirleri
 
@@ -96,23 +96,23 @@ Yazılımcıya bu şema tanıdık gelecektir. Kullanıcı arayüzü moda hızın
 
 ### Dijital karanlık çağ
 
-Kitabın 1999'da yazıldığı düşünülürse en isabetli bölümlerinden biri dijital belleğin kırılganlığı üzerinedir. Brand'in aktardığı espri şöyle: dijital bilgi sonsuza kadar yaşar ya da beş yıl, hangisi önce gelirse. Bitler bozulmadan kopyalanabilir ama onları okuyacak donanım, işletim sistemi, dosya formatı ve uygulama zincirinin tamamı ayakta kalmak zorundadır. Bin yıllık bir parşömeni bugün okuyabiliyoruz, yirmi beş yıllık bir disketi ise çoğumuz okuyamıyoruz. Brand bunun, geride en çok veriyi üreten ama en az iz bırakan dönem olma riskini taşıdığını söyler.
+Kitabın 1999'da yazıldığı düşünülürse en isabetli bölümlerinden biri dijital belleğin kırılganlığı üzerinedir. Brand'in bilgisayar bilimci Jeff Rothenberg'den aktardığı espri şöyle: dijital bilgi sonsuza kadar yaşar ya da beş yıl, hangisi önce gelirse. Bitler bozulmadan kopyalanabilir ama onları okuyacak donanım, işletim sistemi, dosya formatı ve uygulama zincirinin tamamı ayakta kalmak zorundadır. Bin yıllık bir parşömeni bugün okuyabiliyoruz, yirmi beş yıllık bir disketi ise çoğumuz okuyamıyoruz. Brand bunun, geride en çok veriyi üreten ama en az iz bırakan dönem olma riskini taşıdığını söyler.
 
 ### Sonsuz oyun
 
-Brand, James Carse'ın sonlu ve sonsuz oyun ayrımını da ödünç alır. Sonlu oyun kazanmak için oynanır ve biter. Sonsuz oyunun amacı ise oyunun sürmesidir; kurallar da oyun devam edebilsin diye değişir. Uzun vadeli sorumluluk dediğimiz şey, uygarlığı sonsuz bir oyun olarak görmek ve seçenekleri gelecek kuşaklar için açık tutmaktır. Jonas Salk'ın kitapta geçen sorusu aynı fikri tek cümleye indirir: iyi atalar mıyız?
+Brand, James Carse'ın sonlu ve sonsuz oyun ayrımını da ödünç alır. Sonlu oyun kazanmak için oynanır ve biter. Sonsuz oyunun amacı ise oyunun sürmesidir; kurallar da oyun devam edebilsin diye değişir. Uzun vadeli sorumluluk dediğimiz şey, uygarlığı sonsuz bir oyun olarak görmek ve seçenekleri gelecek kuşaklar için açık tutmaktır. Jonas Salk'ın, vakfın da sık sık andığı sorusu aynı fikri tek cümleye indirir: iyi atalar mıyız?
 
-Kitaptaki meşhur meşe kirişleri hikâyesi de buraya bağlanır. Anlatıya göre Oxford'daki New College'ın yemek salonunun dev meşe kirişleri yüzyıllar sonra çürüdüğünde, kolej arazisine tam da bu gün için vaktiyle meşe dikilmiş olduğu ortaya çıkar. Hikâyenin ayrıntıları kolej tarihçilerine göre epey süslenmiş, bunu not etmek lazım. Yine de sorduğu soru yerinde: bugün hangi kurum beş yüz yıl sonraki bakım ihtiyacı için ağaç dikiyor?
+Hillis'in saat denemesinde de anlattığı meşhur meşe kirişleri hikâyesi buraya bağlanır. Anlatıya göre Oxford'daki New College'ın yemek salonunun dev meşe kirişleri yüzyıllar sonra çürüdüğünde, kolej arazisine tam da bu gün için vaktiyle meşe dikilmiş olduğu ortaya çıkar. Hikâye Gregory Bateson'dan geliyor ve gerçek değil: kolejin arşivcisi onu açıkça "mit" olarak niteliyor. Yine de sorduğu soru yerinde: bugün hangi kurum beş yüz yıl sonraki bakım ihtiyacı için ağaç dikiyor?
 
 ## Vakfın Üzerinde Çalıştığı Konular
 
 Saat vakfın simgesi, ama tek işi değil. Kitabın çıkışından bu yana geçen sürede Long Now, aynı fikri farklı alanlarda deneyen bir dizi projeye ve bunları anlatan uzun soluklu bir blog ve seminer arşivine dönüştü.
 
-- **Rosetta Projesi:** Dillerin büyük kısmının bu yüzyılda kaybolma riskine karşı bir arşiv. En bilinen ürünü, avuç içi büyüklüğünde bir nikel disk. Üzerine 1.500'den fazla dilde yaklaşık 13.000 sayfa mikroskobik olarak kazınmış. Okumak için bir dosya formatına ya da yazılıma değil, yalnızca yeterince güçlü bir merceğe ihtiyaç var. Dijital karanlık çağa verilmiş analog bir cevap.
+- **Rosetta Projesi:** Dillerin büyük kısmının bu yüzyılda kaybolma riskine karşı bir arşiv. En bilinen ürünü, avuç içi büyüklüğünde bir nikel disk. Üzerine 1.500'den fazla dilde 13.000'den fazla sayfa mikroskobik olarak kazınmış. Okumak için bir dosya formatına ya da yazılıma değil, yalnızca yeterince güçlü bir merceğe ihtiyaç var. Dijital karanlık çağa verilmiş analog bir cevap.
 - **Long Bets:** Uzun vadeli tahminleri hesap verebilir kılmak için kurulmuş bir bahis platformu. Tahminini yazıyorsun, gerekçeni açıklıyorsun, karşına biri çıkıyor ve kazanılan para bir hayır kurumuna gidiyor. En ünlüsü Warren Buffett'ın 2008'de girdiği bahis: on yıl sonunda sıradan bir S&P 500 endeks fonu, seçilmiş hedge fonlardan daha fazla kazandıracak. Buffett 2017'de açık farkla kazandı. Sitedeki ilk bahis ise hâlâ açık: Mitch Kapor ile Ray Kurzweil, bir makinenin 2029'a kadar Turing testini geçip geçemeyeceği üzerine iddiaya girmiş durumda.
 - **Uzun vadeli düşünme seminerleri:** 2003'ten beri süren konuşma serisi. Konular iklimden dilbilime, şehirlerin ömründen yıldızlararası yolculuğa uzanıyor; ortak payda, konuşmacının meseleye yüzyıllar ölçeğinde bakması.
 - **Manual for Civilization:** "Uygarlığı yeniden kurmak ya da sürdürmek için hangi kitaplar gerekir?" sorusundan çıkan, birkaç bin ciltlik bir kütüphane. Vakfın San Francisco'daki mekânı The Interval'da duruyor.
-- **Revive & Restore:** Biyoteknolojiyi nesli tükenen ya da tükenmek üzere olan türler için kullanmayı araştıran, vakfın içinden çıkıp bağımsızlaşmış bir girişim.
+- **Revive & Restore:** Biyoteknolojiyi nesli tükenen ya da tükenmek üzere olan türler için kullanmayı araştıran, ilk dört yılını vakfın çatısı altında geçirmiş bir girişim.
 
 Blogda işlenen temaların çoğu bu projelerin etrafında dönüyor: dijital koruma ve formatların ömrü, uzun ömürlü kurumlar, nükleer atık sahalarını on bin yıl sonrasının insanına nasıl anlatacağımız, iklim ve derin zaman, eski ağaçlar ve yavaş büyüyen şeyler.
 
@@ -124,7 +124,7 @@ Buraya kadarki kısım kolayca "güzel bir sanat projesi" diye dosyalanabilir. O
 
 Y2K, yılı iki haneyle saklama kararının faturasıydı. Kararı verenler kötü mühendis değildi; bellek pahalıydı ve yazdıkları kodun otuz yıl sonra hâlâ çalışacağına kimse ihtimal vermiyordu. Aynı hatanın yenileri sırada bekliyor. İşaretli 32 bitlik `time_t` 19 Ocak 2038'de taşacak. GPS'in 10 bitlik hafta sayacı her 1024 haftada bir sıfırlanıyor; 1999'da ve 2019'da sıfırlandı, her seferinde hazırlıksız yakalanan alıcılar oldu.
 
-Havacılıkta bu daha da belirgin. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve hâlâ veri gönderiyor; onu bugün işleten ekip, onu tasarlayan ekibin emekli olduktan sonra bıraktığı dokümanlarla çalışıyor. Bir aviyonik ürünün tasarım ömrü rahatlıkla otuz kırk yılı bulur. O süre içinde üzerindeki işlemci üretimden kalkar, derleyicisi desteklenmez olur, onu yazanlar başka işlere geçer.
+Havacılıkta bu daha da belirgin. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve kırk dokuz yıl sonra hâlâ Dünya'ya sinyal gönderiyor; bugün arızalarını gidermeye çalışan ekip, onu tasarlayanların bıraktığı dokümanlarla çalışıyor. Bir aviyonik ürünün tasarım ömrü rahatlıkla otuz kırk yılı bulur. O süre içinde üzerindeki işlemci üretimden kalkar, derleyicisi desteklenmez olur, onu yazanlar başka işlere geçer.
 
 Buradan çıkan dersler basit ve hepsi Hillis'in listesinde var:
 
@@ -141,7 +141,7 @@ Yazılımda dayanıklı malzeme diye bir şey yok, o yüzden bizim için tek se�
 
 ### Geleceğe mesaj bırakmak
 
-Bazı problemlerin ömrü kurumların ömrünü de aşar. Nükleer atık bunun en net örneği. ABD'deki WIPP deposu için yasal gereklilik, sahanın tehlikesini 10.000 yıl sonraki insanlara anlatabilecek işaretlerin tasarlanmasıdır; saatin ufkuyla aynı rakam. Finlandiya'daki Onkalo deposu ise 100.000 yıl için tasarlandı. O kadar süre sonra bugünkü dillerin hiçbiri konuşulmuyor olacak. Buna karşı önerilenler arasında taş anıtlar, çok dilli yazıtlar, resimli anlatımlar ve hatta bilgiyi kuşaktan kuşağa taşıyacak ritüeller var.
+Bazı problemlerin ömrü kurumların ömrünü de aşar. Nükleer atık bunun en net örneği. ABD'deki WIPP deposunda sahanın tehlikesini anlatacak işaretler 10.000 yıllık düzenleyici süre gözetilerek tasarlanıyor; saatin ufkuyla aynı rakam. Finlandiya'daki Onkalo deposunun ise atığı 100.000 yıl boyunca yalıtması gerekiyor. O kadar süre sonra bugünkü dillerin hiçbiri konuşulmuyor olacak. Buna karşı önerilenler arasında taş anıtlar, çok dilli yazıtlar, resimli anlatımlar ve hatta bilgiyi kuşaktan kuşağa taşıyacak ritüeller var.
 
 Aynı ailenin daha iyimser üyeleri de var: dünyanın tohum çeşitliliğini kutup buzulunun altında saklayan Svalbard Küresel Tohum Deposu ve açık kaynak kodun bir kopyasını aynı adada filme basıp saklayan arşivler. Hepsinin ortak tasarım kararı aynı: okuyucunun bizim altyapımıza sahip olduğunu varsayma.
 
@@ -152,7 +152,7 @@ Uzun vadeli problemlerin çoğu teknik değil, teşvik problemidir. Maliyet bug�
 - **Hesap verebilir tahmin.** Long Bets'in yaptığı gibi, tahmini yazıya dökmek, tarihe bağlamak ve ucuna bir şey koymak. Proje ölçeğinde bunun karşılığı, tasarım kararlarını gerekçesiyle kaydetmek ve yıllar sonra dönüp bakmaktır.
 - **Seçenekleri açık tutmak.** Geleceği tahmin edemeyiz, ama geri dönüşü olmayan kararları geciktirebilir ve azaltabiliriz. Yıldönümü odalarını boş bırakmak bunun mimarideki karşılığı.
 - **Yavaş katmanlara yatırım.** Altyapı, standartlar, dokümantasyon ve eğitim hiçbir çeyrekte öne çıkmaz, ama on yılın sonunda farkı onlar yaratır.
-- **Uzun görüşlü kurumlar.** Vakfın kendisi için koyduğu ilkeler arasında sabrı ödüllendirmek, taraf tutmamak ve rakiplerle ittifak kurmak var. Bin yıl yaşayacak bir kurum kimseyle kalıcı düşman olmayı göze alamaz.
+- **Uzun görüşlü kurumlar.** Vakfın kendisi için koyduğu ilkeler arasında sabrı ödüllendirmek, bütün tarafları dikkate almak ve rakiplerle ittifak kurmak var. Bin yıl yaşayacak bir kurum kimseyle kalıcı düşman olmayı göze alamaz.
 
 ## Kapanış
 
@@ -165,8 +165,11 @@ Benim kitaptan aldığım pratik ders daha küçük. Bir tasarım kararı verirk
 ## Kaynaklar
 
 - Stewart Brand, *The Clock of the Long Now: Time and Responsibility*, Basic Books, 1999.
-- Danny Hillis, "The Millennium Clock", *Wired*, 1995.
+- Danny Hillis, "The Millennium Clock", *Wired*, 1995: <https://longnow.org/essays/millennium-clock/>
 - Long Now Foundation: <https://longnow.org>
 - 10.000 Yıl Saati: <https://longnow.org/clock/>
 - Rosetta Projesi: <https://rosettaproject.org>
 - Long Bets: <https://longbets.org>
+- Stewart Brand, "Pace Layering: How Complex Systems Learn and Keep Learning": <https://longnow.org/ideas/pace-layers/>
+- Brian Eno, "The Big Here and Long Now": <https://longnow.org/ideas/the-big-here-and-long-now/>
+- Kevin Kelly, "Clock in the Mountain": <https://longnow.org/ideas/02011/06/16/clock-in-the-mountain>
