@@ -7,12 +7,12 @@ layout: post
 lang: tr
 mermaid: true
 categories: [muhendislik]
-tags: [sistem-muhendisligi, yazilim-muhendisligi]
+tags: [sistem-muhendisligi, aviyonik, yazilim-muhendisligi]
 ---
 
 Batı Teksas'ta, Sierra Diablo dağlarının içine oyulmuş yaklaşık 150 metre derinliğinde bir kuyuya dev bir mekanik saat kuruluyor. Fikir sahibinin ilk tarifiyle: yılda bir kez tık diyecek, yüzyıl kolu yüz yılda bir ilerleyecek, guguk kuşu bin yılda bir çıkacak. Tasarım ömrü 10.000 yıl. Bu ölçüyü biraz yerine oturtmak için: bugünden 10.000 yıl geriye gittiğimizde tarımın yeni başladığı, yazının henüz icat edilmediği bir dünyaya varıyoruz.
 
-Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düşünceyi vakfın kurucularından Stewart Brand 1999'da yayımlanan *The Clock of the Long Now: Time and Responsibility* kitabında anlatıyor. Bu yazıda önce saatin kendisini özetliyorum, ardından kitabın ana fikirlerini ve vakfın yıllardır üzerinde çalıştığı konuları ele alıyorum. Son bölümde de asıl soruya geliyorum: ömrü bizden uzun olan problemlerle nasıl baş edilir ve bundan mühendisliğe ne kalır?
+Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düşünceyi vakfın kurucularından Stewart Brand 1999'da yayımlanan *The Clock of the Long Now: Time and Responsibility* kitabında anlatıyor. Bu yazıda önce saatin kendisini özetliyorum, ardından kitabın ana fikirlerini ve vakfın yıllardır üzerinde çalıştığı konuları ele alıyorum. Son bölümlerde de asıl soruya geliyorum: ömrü bizden uzun olan problemlerle nasıl baş edilir ve bundan aviyoniğe, sistem mühendisliğine ne kalır?
 
 ---
 
@@ -44,7 +44,7 @@ Enerji iki kaynaktan geliyor. Zaman tutma kısmı gündüz ile gece arasındaki 
 
 Evrilebilirlik ilkesinin izleri de mekânda görülüyor. Ana mağaranın yanında, zamana dair işaretlerin biriktirileceği bir dizi küçük niş oyulmuş; vakıf içeriklerinin sürpriz olacağını söylemekle yetiniyor. Saatin yıldönümü göstergeleri de var: ikinci prototip, yıllık yıldönümü göstergesi olarak tasarlanan bir gezegen modeliydi (*orrery*).
 
-İlk prototip 31 Aralık 1999'da çalışmaya başladı; gece yarısı tarih göstergesi 01999'dan 02000'e döndü ve çan iki kez çaldı. Bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saat Jeff Bezos'un arazisinde ve onun finansmanıyla inşa ediliyor. Kuyunun kazısı 2011'de tamamlandı, ilk büyük parçalar 2018'de yeraltında monte edildi, çanlar ilk kez 2022'de çaldı ve saat 2025 yaz gündönümünde kendini ilk kez güneşe göre ayarladı. 2026 itibarıyla devreye alma çalışmaları sürüyor.
+İlk prototip 31 Aralık 1999'da çalışmaya başladı; gece yarısı tarih göstergesi 01999'dan 02000'e döndü ve çan iki kez çaldı. Bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saat Jeff Bezos'un arazisinde ve onun finansmanıyla inşa ediliyor. Bezos 2011'de projeye 42 milyon dolar ayırdığını açıkladı; basında yıllardır aynı rakam geçiyor. Güncellenmiş bir toplam maliyet yayımlanmadı, dolayısıyla bu rakamı nihai fatura değil açıklanan taahhüt olarak okumak gerek. Kuyunun kazısı 2011'de tamamlandı, ilk büyük parçalar 2018'de yeraltında monte edildi, çanlar ilk kez 2022'de çaldı ve saat 2025 yaz gündönümünde kendini ilk kez güneşe göre ayarladı. 2026 itibarıyla devreye alma çalışmaları sürüyor.
 
 ## Kitabın Ana Fikirleri
 
@@ -124,7 +124,7 @@ Buraya kadarki kısım kolayca "güzel bir sanat projesi" diye dosyalanabilir. O
 
 Y2K, yılı iki haneyle saklama kararının faturasıydı. Kararı verenler kötü mühendis değildi; bellek pahalıydı ve yazdıkları kodun otuz yıl sonra hâlâ çalışacağına kimse ihtimal vermiyordu. Aynı hatanın yenileri sırada bekliyor. İşaretli 32 bitlik `time_t` 19 Ocak 2038'de taşacak. GPS'in 10 bitlik hafta sayacı her 1024 haftada bir sıfırlanıyor; 1999'da ve 2019'da sıfırlandı, her seferinde hazırlıksız yakalanan alıcılar oldu.
 
-Havacılıkta bu daha da belirgin. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve kırk dokuz yıl sonra hâlâ Dünya'ya sinyal gönderiyor; bugün arızalarını gidermeye çalışan ekip, onu tasarlayanların bıraktığı dokümanlarla çalışıyor. Bir aviyonik ürünün tasarım ömrü rahatlıkla otuz kırk yılı bulur. O süre içinde üzerindeki işlemci üretimden kalkar, derleyicisi desteklenmez olur, onu yazanlar başka işlere geçer.
+Havacılıkta bu daha da belirgin. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve kırk dokuz yıl sonra hâlâ Dünya'ya sinyal gönderiyor; bugün arızalarını gidermeye çalışan ekip, onu tasarlayanların bıraktığı dokümanlarla çalışıyor. Bir aviyonik ürünün hizmet ömrü rahatlıkla otuz kırk yılı bulur. O süre içinde üzerindeki işlemci üretimden kalkar, derleyicisi desteklenmez olur, onu yazanlar başka işlere geçer. Bu konuya aşağıda ayrıca dönüyorum.
 
 Buradan çıkan dersler basit ve hepsi Hillis'in listesinde var:
 
@@ -150,9 +150,48 @@ Aynı ailenin daha iyimser üyeleri de var: dünyanın tohum çeşitliliğini ku
 Uzun vadeli problemlerin çoğu teknik değil, teşvik problemidir. Maliyet bugün ödenir, fayda başkasına ve çok sonra gelir. Brand'in ve vakfın önerdiği araçlar mütevazı ama işe yarar türden:
 
 - **Hesap verebilir tahmin.** Long Bets'in yaptığı gibi, tahmini yazıya dökmek, tarihe bağlamak ve ucuna bir şey koymak. Proje ölçeğinde bunun karşılığı, tasarım kararlarını gerekçesiyle kaydetmek ve yıllar sonra dönüp bakmaktır.
-- **Seçenekleri açık tutmak.** Geleceği tahmin edemeyiz, ama geri dönüşü olmayan kararları geciktirebilir ve azaltabiliriz. Yıldönümü odalarını boş bırakmak bunun mimarideki karşılığı.
+- **Seçenekleri açık tutmak.** Geleceği tahmin edemeyiz, ama geri dönüşü olmayan kararları geciktirebilir ve azaltabiliriz. Saatteki nişlerin içeriğini baştan belirlememek bunun mimarideki karşılığı.
 - **Yavaş katmanlara yatırım.** Altyapı, standartlar, dokümantasyon ve eğitim hiçbir çeyrekte öne çıkmaz, ama on yılın sonunda farkı onlar yaratır.
 - **Uzun görüşlü kurumlar.** Vakfın kendisi için koyduğu ilkeler arasında sabrı ödüllendirmek, bütün tarafları dikkate almak ve rakiplerle ittifak kurmak var. Bin yıl yaşayacak bir kurum kimseyle kalıcı düşman olmayı göze alamaz.
+
+## Aviyonik ve Sistem Mühendisliği Açısından
+
+Aviyonik, bu kitabı okurken en çok tanıdık gelen alan. Bir uçak programının geliştirilmesi on yılı bulabilir, ardından otuz kırk yıl, bazen çok daha uzun süre hizmet verir. Bu sürenin tamamında sistemin doğru çalışması beklenir: sivil sertifikasyonda felaketle sonuçlanabilecek bir arıza durumu için kabul edilen olasılık, uçuş saati başına milyarda bir (10⁻⁹) mertebesindedir. Yani hem geliştirme hem kullanım ömrü uzun, hata payı ise çok küçük. Saatin tasarımcılarının karşılaştığı problem ölçek olarak farklı, tür olarak aynı.
+
+### Bir aviyonik sistemin hız katmanları
+
+Brand'in şeması aviyonik bir sisteme neredeyse birebir uyarlanabiliyor. Her katman farklı hızda değişir ve değiştirilmesinin maliyeti aşağı indikçe artar:
+
+| Katman | Değişim hızı | Örnek |
+|---|---|---|
+| Konfigürasyon ve görev verisi | Haftalar, aylar | Veritabanları, parametre tabloları, seyrüsefer verisi |
+| Uygulama yazılımı | Aylar, yıllar | İşlev güncellemeleri, yeni modlar |
+| Platform yazılımı | Yıllar | İşletim sistemi, sürücüler, ara katman |
+| Donanım | On yıllar | İşlemci kartı, LRU, güç ve soğutma |
+| Arayüz standartları | Kuşaklar | 1970'lerde tanımlanan ARINC 429 ve MIL-STD-1553 hâlâ uçuyor |
+| Hava aracı ve sertifikasyon temeli | Platformun ömrü | Gövde, kablolama, tip sertifikası |
+
+Geliştirme verimliliğinin büyük kısmı bu katmanların birbirine karışmamasına bağlı. Sık değişecek bir parametre uygulama kodunun içine gömülmüşse her değişiklik yeniden doğrulama ve yeniden sertifikasyon faturası çıkarır. Aynı parametre ayrı yüklenebilen bir konfigürasyon tablosundaysa etkisi sınırlı kalır. Entegre modüler aviyonik (IMA) ve ARINC 653 bölümlemesinin arkasındaki fikir de budur: uygulamaları birbirinden ve platformdan yalıtmak, böylece birinde yapılan değişikliğin diğerlerini yeniden doğrulamayı gerektirmemesini sağlamak. Bu konunun yazılım tarafını [Coupling Dengesi]({% post_url 2026-06-04-coupling-dengesi %}) yazısında ele almıştım.
+
+Brand'in uyarısı burada da geçerli: hızlı katmanın temposu yavaş katmana dayatıldığında sistem bozulur. Takvim baskısıyla arayüz kontrol dokümanını "sonra düzeltiriz" diye geçmek, ticaretin hızını altyapıya dayatmaktır. Bedeli entegrasyonda ve sonraki her güncellemede ödenir.
+
+### Kitaptan geliştirme sürecine taşınabilecek fikirler
+
+Kitap bir mühendislik el kitabı değil, ama içindeki fikirlerin bir kısmı uzun soluklu bir geliştirme sürecine doğrudan uygulanabiliyor.
+
+**Hızlı olan önerir, yavaş olan karara bağlar.** Kitabın en bilinen cümlesi aynı zamanda iyi bir süreç tarifi. Prototip, model ve simülasyon hızlı katmandır; ucuz denenir, ucuz çöpe atılır. Gereksinim temel çizgisi (*baseline*), arayüz tanımları ve konfigürasyon kontrolü yavaş katmandır; değişikliği yavaş ve bilinçli kabul eder. Verimsizlik iki katman yer değiştirdiğinde başlar: gereksinimler her hafta değişiyorsa ya da tek satırlık bir deneme için haftalarca onay bekleniyorsa. [Sistem mühendisliğinin]({% post_url 2026-05-26-sistem-muhendisligi-nedir %}) V modeli de aynı şeyi söyler: hatayı sol kolda, yani ucuz ve hızlı olduğu yerde yakalamak.
+
+**Önce küçüğünü yap.** Hillis'in ölçeklenebilirlik ilkesi boşuna konmamış. Dağdaki saatten önce masa üstü prototipler yapıldı ve her biri tasarımın bir parçasını sınadı: ilki zaman tutma ve sayma mekanizmasını, ikincisi gezegen göstergesini. Texas'taki saat bile başlangıçta Nevada'da yapılması düşünülen saatin prototipi olarak tasarlanmıştı. Aviyonikteki karşılığı model tabanlı tasarım, masa üstü entegrasyon ve donanım çevrimde testlerdir. Riski en pahalı aşamadan, yani uçak üstü entegrasyondan ve uçuş testinden önce almak, takvimin en büyük sigortasıdır.
+
+**Şeffaflık doğrulamayı ucuzlatır.** Saatte kapalı kutu yok, çünkü anlaşılamayan şey onarılamaz. Emniyet kritik yazılımda bunun karşılığı çok somut: DO-178C kapsamında maliyetin büyük kısmı kod yazmaya değil, kodun doğru olduğunu göstermeye gider. Basit, izlenebilir ve gözden geçirilebilir bir tasarım, her doğrulama turunda kendini geri öder. Zekice ama kapalı bir çözüm ise her gözden geçirmede, her yapısal kapsama analizinde ve her personel değişiminde yeniden fatura keser.
+
+**Tek bir geleceğe göre tasarlama.** Brand, uzun vadede tahmine güvenmek yerine senaryolarla çalışmayı önerir: birbirinden çok farklı birkaç geleceği ciddiye al ve hepsinde ayakta kalan stratejiyi seç. Otuz yıllık bir platformda hangi işlevin ekleneceğini kimse bilemez, ama bir şeylerin ekleneceği kesindir. Bunun mühendislikteki karşılığı büyüme payıdır: işlemci ve bellek rezervi, boş giriş/çıkış kanalları, genişletilebilir veri yolu tanımları. Bu paylar ilk gün israf gibi görünür, on beşinci yıldaki modernizasyonda ise projeyi mümkün kılan şey olur.
+
+**Güvenilir olanla doğru olanı birleştir.** Saatin zaman tutma mimarisi iyi bir sistem mühendisliği örneği. Sarkaç yavaş ve dayanıklıdır ama zamanla kayar; güneş ise çok doğrudur ama bulutlu günlerde yoktur. Saat ikisini birleştirir: sürekli çalışan ama kayan bir kaynağı, ara sıra gelen ama doğru bir referansla düzeltir. Seyrüsefer mühendisleri bu yapıyı hemen tanır; ataletsel sistem ile GPS'in birleştirilmesi aynı fikirdir ve arkasındaki matematik [Kalman filtresidir]({% post_url 2026-06-02-kalman-filtresi %}).
+
+**Arızasızlığı sadelikle ve düşük stresle kazan.** Saat az parçayla, yavaş hareketle ve yağlama gerektirmeyen yataklarla çalışır; aşınacak şey ne kadar azsa arıza o kadar azdır. Aviyonikte de güvenilirliğin büyük kısmı test aşamasında değil tasarım aşamasında kazanılır: bileşenleri sınır değerlerinin altında çalıştırmak (*derating*), parça sayısını azaltmak, arıza modlarını baştan analiz etmek. Hizmet ömrü boyunca hata yapmama hedefi, sonradan eklenen bir özellik olamaz.
+
+**Bilgiyi insanlarla birlikte yaşat.** Geliştirmesi on yıl süren bir programda ekip en az bir kez büyük ölçüde değişir. Kitabın dijital karanlık çağ uyarısı proje içinde de geçerlidir: derleyici, test düzeneği, gereksinim veritabanı ve onları kullanmayı bilen insanlar birlikte korunmadığında kaynak kodun elde olması yetmez. Kararların gerekçesini yazmak, araç zincirini arşivlemek ve bilgi aktarımını planlamak, otuz yıl sonraki bakım ekibi için yapılabilecek en ucuz yatırımdır.
 
 ## Kapanış
 
@@ -166,6 +205,7 @@ Benim kitaptan aldığım pratik ders daha küçük. Bir tasarım kararı verirk
 
 - Stewart Brand, *The Clock of the Long Now: Time and Responsibility*, Basic Books, 1999.
 - Danny Hillis, "The Millennium Clock", *Wired*, 1995: <https://longnow.org/essays/millennium-clock/>
+- Danny Hillis, 10.000 Yıl Saati hakkında sık sorulan sorular: <https://longnow.org/clock/faq/>
 - Long Now Foundation: <https://longnow.org>
 - 10.000 Yıl Saati: <https://longnow.org/clock/>
 - Rosetta Projesi: <https://rosettaproject.org>
