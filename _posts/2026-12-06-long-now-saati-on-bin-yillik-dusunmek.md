@@ -12,7 +12,7 @@ tags: [sistem-muhendisligi, aviyonik, yazilim-muhendisligi]
 
 Batı Teksas'ta, Sierra Diablo dağlarının içine oyulmuş yaklaşık 150 metre derinliğinde bir kuyuya dev bir mekanik saat kuruluyor. Fikir sahibinin ilk tarifiyle: yılda bir kez tık diyecek, yüzyıl kolu yüz yılda bir ilerleyecek, guguk kuşu bin yılda bir çıkacak. Tasarım ömrü 10.000 yıl. Bu ölçüyü biraz yerine oturtmak için: bugünden 10.000 yıl geriye gittiğimizde tarımın yeni başladığı, yazının henüz icat edilmediği bir dünyaya varıyoruz.
 
-Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düşünceyi vakfın kurucularından Stewart Brand 1999'da yayımlanan *The Clock of the Long Now: Time and Responsibility* kitabında anlatıyor. Bu yazıda önce saatin kendisini özetliyorum, ardından kitabın ana fikirlerini ve vakfın yıllardır üzerinde çalıştığı konuları ele alıyorum. Son bölümlerde de asıl soruya geliyorum: ömrü bizden uzun olan problemlerle nasıl baş edilir ve bundan aviyoniğe, sistem mühendisliğine ne kalır?
+Saat, Long Now Foundation'ın projesi. Fikrin hikâyesini ve arkasındaki düşünceyi vakfın kurucularından Stewart Brand 1999'da yayımlanan *The Clock of the Long Now: Time and Responsibility* kitabında anlatıyor. Bu yazıda önce saatin kendisini özetliyorum, ardından kitabın ana fikirlerini ele alıyorum. Yazının ağırlığı ise sonraki bölümlerde: ömrü onu tasarlayanlardan uzun olan sistemler nasıl tasarlanır ve bundan aviyoniğe, sistem mühendisliğine ne kalır?
 
 ---
 
@@ -44,7 +44,7 @@ Enerji iki kaynaktan geliyor. Zaman tutma kısmı gündüz ile gece arasındaki 
 
 Evrilebilirlik ilkesinin izleri de mekânda görülüyor. Ana mağaranın yanında, zamana dair işaretlerin biriktirileceği bir dizi küçük niş oyulmuş; vakıf içeriklerinin sürpriz olacağını söylemekle yetiniyor. Saatin yıldönümü göstergeleri de var: ikinci prototip, yıllık yıldönümü göstergesi olarak tasarlanan bir gezegen modeliydi (*orrery*).
 
-İlk prototip 31 Aralık 1999'da çalışmaya başladı; gece yarısı tarih göstergesi 01999'dan 02000'e döndü ve çan iki kez çaldı. Bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saat Jeff Bezos'un arazisinde ve onun finansmanıyla inşa ediliyor. Bezos 2011'de projeye 42 milyon dolar ayırdığını açıkladı; basında yıllardır aynı rakam geçiyor. Güncellenmiş bir toplam maliyet yayımlanmadı, dolayısıyla bu rakamı nihai fatura değil açıklanan taahhüt olarak okumak gerek. Kuyunun kazısı 2011'de tamamlandı, ilk büyük parçalar 2018'de yeraltında monte edildi, çanlar ilk kez 2022'de çaldı ve saat 2025 yaz gündönümünde kendini ilk kez güneşe göre ayarladı. 2026 itibarıyla devreye alma çalışmaları sürüyor.
+İlk prototip 31 Aralık 1999'da çalışmaya başladı; gece yarısı tarih göstergesi 01999'dan 02000'e döndü ve çan iki kez çaldı. Bugün Londra'daki Science Museum'da duruyor. Tam ölçekli saatin arazisini ve finansmanını Jeff Bezos sağlıyor; 2011'de açıklanan bütçe 42 milyon dolar, güncel bir toplam maliyet ise yayımlanmadı. Kuyunun kazısı 2011'de tamamlandı, ilk büyük parçalar 2018'de yeraltında monte edildi, çanlar ilk kez 2022'de çaldı ve saat 2025 yaz gündönümünde kendini ilk kez güneşe göre ayarladı. 2026 itibarıyla devreye alma çalışmaları sürüyor.
 
 ## Kitabın Ana Fikirleri
 
@@ -104,34 +104,55 @@ Brand, James Carse'ın sonlu ve sonsuz oyun ayrımını da ödünç alır. Sonlu
 
 Hillis'in saat denemesinde de anlattığı meşhur meşe kirişleri hikâyesi buraya bağlanır. Anlatıya göre Oxford'daki New College'ın yemek salonunun dev meşe kirişleri yüzyıllar sonra çürüdüğünde, kolej arazisine tam da bu gün için vaktiyle meşe dikilmiş olduğu ortaya çıkar. Hikâye Gregory Bateson'dan geliyor ve gerçek değil: kolejin arşivcisi onu açıkça "mit" olarak niteliyor. Yine de sorduğu soru yerinde: bugün hangi kurum beş yüz yıl sonraki bakım ihtiyacı için ağaç dikiyor?
 
-## Vakfın Üzerinde Çalıştığı Konular
+## Vakfın Diğer İşleri
 
-Saat vakfın simgesi, ama tek işi değil. Kitabın çıkışından bu yana geçen sürede Long Now, aynı fikri farklı alanlarda deneyen bir dizi projeye ve bunları anlatan uzun soluklu bir blog ve seminer arşivine dönüştü.
+Saat vakfın simgesi, ama tek işi değil. Aynı fikri başka alanlarda deneyen iki projesi bu yazının konusuyla doğrudan ilgili.
 
-- **Rosetta Projesi:** Dillerin büyük kısmının bu yüzyılda kaybolma riskine karşı bir arşiv. En bilinen ürünü, avuç içi büyüklüğünde bir nikel disk. Üzerine 1.500'den fazla dilde 13.000'den fazla sayfa mikroskobik olarak kazınmış. Okumak için bir dosya formatına ya da yazılıma değil, yalnızca yeterince güçlü bir merceğe ihtiyaç var. Dijital karanlık çağa verilmiş analog bir cevap.
-- **Long Bets:** Uzun vadeli tahminleri hesap verebilir kılmak için kurulmuş bir bahis platformu. Tahminini yazıyorsun, gerekçeni açıklıyorsun, karşına biri çıkıyor ve kazanılan para bir hayır kurumuna gidiyor. En ünlüsü Warren Buffett'ın 2008'de girdiği bahis: on yıl sonunda sıradan bir S&P 500 endeks fonu, seçilmiş hedge fonlardan daha fazla kazandıracak. Buffett 2017'de açık farkla kazandı. Sitedeki ilk bahis ise 2002'den beri açık: Mitch Kapor ile Ray Kurzweil, bir makinenin 2029'a kadar Turing testini geçip geçemeyeceği üzerine 20.000 dolarına iddiaya girmiş durumda. Büyük dil modelleri kısa sohbetlerde insanlardan ayırt edilemez hâle geldi, ama bahis henüz sonuçlanmadı. Çünkü iki taraf "Turing testi"nin ne olduğunu baştan yazıya dökmüş: birkaç dakikalık sohbet değil, hakemlerin her adayla saatlerce görüştüğü, kuralları ayrıntılı tanımlanmış bir sınav. İyi yazılmış bir gereksinimin, yirmi yıl sonra çıkan tartışmayı nasıl önlediğine güzel bir örnek.
-- **Uzun vadeli düşünme seminerleri:** 2003'ten beri süren konuşma serisi. Konular iklimden dilbilime, şehirlerin ömründen yıldızlararası yolculuğa uzanıyor; ortak payda, konuşmacının meseleye yüzyıllar ölçeğinde bakması.
-- **Manual for Civilization:** "Uygarlığı yeniden kurmak ya da sürdürmek için hangi kitaplar gerekir?" sorusundan çıkan, birkaç bin ciltlik bir kütüphane. Vakfın San Francisco'daki mekânı The Interval'da duruyor.
-- **Revive & Restore:** Biyoteknolojiyi nesli tükenen ya da tükenmek üzere olan türler için kullanmayı araştıran, ilk dört yılını vakfın çatısı altında geçirmiş bir girişim.
+**Rosetta Projesi**, dijital karanlık çağa verilmiş analog bir cevap. Avuç içi büyüklüğünde bir nikel diskin üzerine 1.500'den fazla dilde 13.000'den fazla sayfa mikroskobik olarak kazınmış. Okumak için bir dosya formatına ya da yazılıma değil, yalnızca yeterince güçlü bir merceğe ihtiyaç var.
 
-Blogda işlenen temaların çoğu bu projelerin etrafında dönüyor: dijital koruma ve formatların ömrü, uzun ömürlü kurumlar, nükleer atık sahalarını on bin yıl sonrasının insanına nasıl anlatacağımız, iklim ve derin zaman, eski ağaçlar ve yavaş büyüyen şeyler.
+**Long Bets** ise uzun vadeli tahminleri hesap verebilir kılmak için kurulmuş bir bahis platformu: tahminini ve gerekçeni yazıyorsun, karşına biri çıkıyor, kazanılan para bir hayır kurumuna gidiyor. Sitedeki ilk bahis 2002'den beri açık: Mitch Kapor ile Ray Kurzweil, bir makinenin 2029'a kadar Turing testini geçip geçemeyeceği üzerine iddiaya girmiş durumda. Büyük dil modelleri kısa sohbetlerde insanlardan ayırt edilemez hâle geldi, ama bahis henüz sonuçlanmadı. Çünkü iki taraf "Turing testi"nin ne olduğunu baştan yazıya dökmüş: birkaç dakikalık sohbet değil, hakemlerin her adayla saatlerce görüştüğü bir sınav. İyi yazılmış bir gereksinimin, yirmi yıl sonra çıkacak tartışmayı nasıl önlediğine güzel bir örnek.
 
-## Uzun Vadeli Problemler ve Çözümler
+## Tasarlayanından Uzun Yaşayan Sistemler
 
-Buraya kadarki kısım kolayca "güzel bir sanat projesi" diye dosyalanabilir. Oysa ömrü onu tasarlayanlardan uzun olan sistemler mühendisliğin gündelik gerçeği ve bu problemlerin bir kısmı hâlihazırda masamızda duruyor.
+Buraya kadarki kısım kolayca "güzel bir sanat projesi" diye dosyalanabilir. Oysa ömrü onu tasarlayanlardan uzun olan sistemler mühendisliğin gündelik gerçeği. Saatin on bin yıllık ufku bu problemi abartarak görünür kılıyor, ama aynı problem otuz yıllık bir ufukta da bütün ağırlığıyla var: sistemi tasarlayan kişi, sistem hâlâ çalışırken ortada olmayacak.
 
 ### Zamanı kısa sanmanın bedeli
 
 Y2K, yılı iki haneyle saklama kararının faturasıydı. Kararı verenler kötü mühendis değildi; bellek pahalıydı ve yazdıkları kodun otuz yıl sonra hâlâ çalışacağına kimse ihtimal vermiyordu. Aynı hatanın yenileri sırada bekliyor. İşaretli 32 bitlik `time_t` 19 Ocak 2038'de taşacak. GPS'in 10 bitlik hafta sayacı her 1024 haftada bir sıfırlanıyor; 1999'da ve 2019'da sıfırlandı, her seferinde hazırlıksız yakalanan alıcılar oldu.
 
-Havacılıkta bu daha da belirgin. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve kırk dokuz yıl sonra hâlâ Dünya'ya sinyal gönderiyor; bugün arızalarını gidermeye çalışan ekip, onu tasarlayanların bıraktığı dokümanlarla çalışıyor. Bir aviyonik ürünün hizmet ömrü rahatlıkla otuz kırk yılı bulur. O süre içinde üzerindeki işlemci üretimden kalkar, derleyicisi desteklenmez olur, onu yazanlar başka işlere geçer. Bu konuya aşağıda ayrıca dönüyorum.
+Bu hataların ortak yanı teknik değil. Hepsinde tasarımcı, sistemin ömrünü kendi ufkuyla sınırlı varsaydı ve bu varsayımı hiçbir yere yazmadı. Sistemler ise neredeyse her zaman beklenenden uzun yaşar, çünkü çalışan bir şeyi değiştirmek pahalı ve risklidir.
 
-Buradan çıkan dersler basit ve hepsi Hillis'in listesinde var:
+Havacılık ve uzay bunun en uç örneklerini veriyor. B-52 ilk uçuşunu 1952'de yaptı ve 2050'lere kadar hizmette kalması planlanıyor; aynı ailenin üç kuşağının bu uçakta görev yaptığı örnekler var. Voyager 1 1977'de fırlatıldı ve kırk dokuz yıl sonra hâlâ Dünya'ya sinyal gönderiyor. 2023'teki arızasında mühendisler onlarca yıllık dokümanlara döndüler ve bozulan bellek bölgesindeki kodu, bir ışık gününe yakın uzaklıktaki bilgisayarda başka bir yere taşıdılar. O bilgisayarı tasarlayanların çoğu artık hayatta değil; onarımı mümkün kılan şey geride bıraktıkları kâğıtlardı.
 
-- **Ömür varsayımını yaz.** "Bu sistem ne kadar yaşayacak?" sorusunun cevabı bir gereksinim olmalı. Çoğu zaman doğru cevap, ilk tahminin birkaç katıdır.
+### Sistem yaşarken neler kaybolur
+
+Uzun ömürlü bir sistemde donanım en son eskiyen şeydir. Ondan önce, çevresindeki her şey birer birer çekilir:
+
+| Ne kaybolur | Kabaca ne zaman | Sonucu |
+|---|---|---|
+| Tasarım gerekçesi | İlk yıllar | "Neden böyle yapılmış?" sorusunun cevabı kalmaz; kimse dokunmaya cesaret edemez |
+| Ekip | 5-10 yıl | Yazılı olmayan bilgi (*tacit knowledge*) ekiple birlikte gider |
+| Geliştirme araçları | 10-15 yıl | Derleyici, işletim sistemi ve lisans sunucusu desteklenmez olur |
+| Test altyapısı | 10-20 yıl | Test düzeneği bozulur, yedek parçası bulunmaz; değişiklik doğrulanamaz |
+| Parçalar ve tedarikçiler | 10-20 yıl | Bileşen üretimden kalkar, üreticisi el değiştirir ya da kapanır |
+| Kullanım ortamı | Sürekli | Sistem, tasarlanmadığı görevlerde ve koşullarda kullanılmaya başlar |
+
+Tablonun son satırı en sinsi olanı. Bir sistem yeterince uzun yaşarsa, mutlaka tasarımcısının aklından geçmeyen bir bağlamda kullanılır. Ariane 5'in 1996'daki ilk uçuşu bunun ders kitabı örneği. Ataletsel referans sisteminin yazılımı Ariane 4'ten alınmıştı ve orada yıllarca sorunsuz çalışmıştı. Ariane 5'in yörüngesi farklıydı; yatay hızla ilgili bir değer, 64 bitlik kayan noktadan 16 bitlik tam sayıya çevrilirken taştı ve roket kalkıştan yaklaşık kırk saniye sonra kendini imha etti. Üstelik taşmaya yol açan işlev, Ariane 4'ten kalma bir gereksinim yüzünden çalışıyordu ve Ariane 5'te kalkıştan sonra hiçbir işe yaramıyordu. Kod yanlış değildi. Yanlış olan, kodun içine gömülü ve hiçbir yerde yazmayan "bu değer şu aralığın dışına çıkmaz" varsayımının, onu yazanların bilmediği bir araca taşınmasıydı.
+
+B-52 de aynı hikâyenin başarılı tarafı: yüksek irtifa bombardıman uçağı olarak tasarlandı, yıllar içinde alçak irtifa görevlerine ve seyir füzesi taşıyıcılığına uyarlandı. Bunu mümkün kılan, gövdenin ve sistemlerinin ilk gün gereksiz görünen paylarla tasarlanmış olmasıydı.
+
+### Tanımadığın biri için tasarlamak
+
+Hillis'in beş ilkesi aslında tek bir kabulden çıkar: saati onaracak kişi onu yapanları hiç tanımayacak, onlara soru soramayacak ve muhtemelen onların dilini konuşmayacak. Uzun ömürlü bir sistemi tasarlarken sorulacak soru da budur: bu sistemi benden sonra devralacak yabancının elinde ne olacak?
+
+- **Ömür varsayımını yaz.** "Bu sistem ne kadar yaşayacak?" sorusunun cevabı bir gereksinim olmalı. Çoğu zaman doğru cevap, ilk tahminin birkaç katıdır. Sayaç genişliklerinden tarih formatlarına, bellek aşınmasından sertifika sürelerine kadar pek çok karar bu tek sayıya bağlıdır.
+- **Neyi değil, nedenini kaydet.** Kod ve çizim neyin yapıldığını zaten gösterir. Kaybolan şey gerekçedir: hangi seçenekler elendi, hangi varsayım altında, hangi kısıt yüzünden. Ariane 5'i düşüren şey eksik bir "neden" kaydıydı.
+- **Varsayımları sınırlarında denetle.** Yazıya dökülmüş bir varsayım iyidir, çalışma zamanında denetlenen bir varsayım daha iyidir. Aralık kontrolleri ve arayüz sözleşmeleri, sistemin yeni bir bağlama taşındığında sessizce değil gürültüyle bozulmasını sağlar.
 - **Şeffaflığı kurnazlığa tercih et.** On yıl sonra kodu okuyacak kişi senin bağlamına sahip olmayacak. Düz ve sıkıcı çözüm, zekice ve kapalı olandan uzun yaşar.
-- **Bakım yapılabilirliği tasarla.** Hillis'in "Bronz Çağı teknolojisiyle onarılabilsin" ölçütünün bizdeki karşılığı, sistemin on yıl sonra bulunabilecek araçlarla derlenebilmesi, test edilebilmesi ve onarılabilmesidir. Parça ve araç eskimesini (*obsolescence*) baştan planlamak bunun parçası.
+- **Sistemi yeniden üretilebilir tut.** Hillis'in "Bronz Çağı teknolojisiyle onarılabilsin" ölçütünün bizdeki karşılığı, sistemin on yıl sonra bulunabilecek araçlarla derlenebilmesi, test edilebilmesi ve onarılabilmesidir. Araç zincirini ve test düzeneğini ürünün parçası saymak, parça eskimesini (*obsolescence*) baştan planlamak bunun gereği.
 - **Açık formatlara yaslan.** Düz metin, belgelenmiş protokoller, standart arayüzler. Rosetta diskinin dersi: okumak için gereken altyapı ne kadar azsa bilgi o kadar uzun yaşar.
+- **Pay bırak.** Sistemin gelecekte ne için kullanılacağını bilemezsin, ama bir şeyler ekleneceğini bilirsin. İşlemci, bellek, güç ve arayüz rezervi, tanımadığın birine bırakılmış seçeneklerdir.
+- **Devri planla.** Ekip değişimi bir kaza değil, takvimi belli bir olaydır. Bilgi aktarımını proje planına iş kalemi olarak koymak, en ucuz risk azaltma yöntemlerinden biri.
 
 ### Süreklilik malzemede değil süreçte
 
@@ -185,13 +206,11 @@ Kitap bir mühendislik el kitabı değil, ama içindeki fikirlerin bir kısmı u
 
 **Şeffaflık doğrulamayı ucuzlatır.** Saatte kapalı kutu yok, çünkü anlaşılamayan şey onarılamaz. Emniyet kritik yazılımda bunun karşılığı çok somut: DO-178C kapsamında maliyetin büyük kısmı kod yazmaya değil, kodun doğru olduğunu göstermeye gider. Basit, izlenebilir ve gözden geçirilebilir bir tasarım, her doğrulama turunda kendini geri öder. Zekice ama kapalı bir çözüm ise her gözden geçirmede, her yapısal kapsama analizinde ve her personel değişiminde yeniden fatura keser.
 
-**Tek bir geleceğe göre tasarlama.** Brand, uzun vadede tahmine güvenmek yerine senaryolarla çalışmayı önerir: birbirinden çok farklı birkaç geleceği ciddiye al ve hepsinde ayakta kalan stratejiyi seç. Otuz yıllık bir platformda hangi işlevin ekleneceğini kimse bilemez, ama bir şeylerin ekleneceği kesindir. Bunun mühendislikteki karşılığı büyüme payıdır: işlemci ve bellek rezervi, boş giriş/çıkış kanalları, genişletilebilir veri yolu tanımları. Bu paylar ilk gün israf gibi görünür, on beşinci yıldaki modernizasyonda ise projeyi mümkün kılan şey olur.
+**Tek bir geleceğe göre tasarlama.** Brand, uzun vadede tahmine güvenmek yerine senaryolarla çalışmayı önerir: birbirinden çok farklı birkaç geleceği ciddiye al ve hepsinde ayakta kalan stratejiyi seç. Yukarıda sözünü ettiğim büyüme payı bunun mühendislikteki karşılığıdır: ilk gün israf gibi görünür, on beşinci yıldaki modernizasyonda ise projeyi mümkün kılan şey olur.
 
 **Güvenilir olanla doğru olanı birleştir.** Saatin zaman tutma mimarisi iyi bir sistem mühendisliği örneği. Sarkaç yavaş ve dayanıklıdır ama zamanla kayar; güneş ise çok doğrudur ama bulutlu günlerde yoktur. Saat ikisini birleştirir: sürekli çalışan ama kayan bir kaynağı, ara sıra gelen ama doğru bir referansla düzeltir. Seyrüsefer mühendisleri bu yapıyı hemen tanır; ataletsel sistem ile GPS'in birleştirilmesi aynı fikirdir ve arkasındaki matematik [Kalman filtresidir]({% post_url 2026-06-02-kalman-filtresi %}).
 
 **Arızasızlığı sadelikle ve düşük stresle kazan.** Saat az parçayla, yavaş hareketle ve yağlama gerektirmeyen yataklarla çalışır; aşınacak şey ne kadar azsa arıza o kadar azdır. Aviyonikte de güvenilirliğin büyük kısmı test aşamasında değil tasarım aşamasında kazanılır: bileşenleri sınır değerlerinin altında çalıştırmak (*derating*), parça sayısını azaltmak, arıza modlarını baştan analiz etmek. Hizmet ömrü boyunca hata yapmama hedefi, sonradan eklenen bir özellik olamaz.
-
-**Bilgiyi insanlarla birlikte yaşat.** Geliştirmesi on yıl süren bir programda ekip en az bir kez büyük ölçüde değişir. Kitabın dijital karanlık çağ uyarısı proje içinde de geçerlidir: derleyici, test düzeneği, gereksinim veritabanı ve onları kullanmayı bilen insanlar birlikte korunmadığında kaynak kodun elde olması yetmez. Kararların gerekçesini yazmak, araç zincirini arşivlemek ve bilgi aktarımını planlamak, otuz yıl sonraki bakım ekibi için yapılabilecek en ucuz yatırımdır.
 
 ## Kapanış
 
@@ -210,6 +229,8 @@ Benim kitaptan aldığım pratik ders daha küçük. Bir tasarım kararı verirk
 - 10.000 Yıl Saati: <https://longnow.org/clock/>
 - Rosetta Projesi: <https://rosettaproject.org>
 - Long Bets: <https://longbets.org>
+- Ariane 501 soruşturma kurulu raporu, ESA, 1996: <https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report>
+- NASA, Voyager 1 arıza güncellemesi, Nisan 2024: <https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/>
 - Stewart Brand, "Pace Layering: How Complex Systems Learn and Keep Learning": <https://longnow.org/ideas/pace-layers/>
 - Brian Eno, "The Big Here and Long Now": <https://longnow.org/ideas/the-big-here-and-long-now/>
 - Kevin Kelly, "Clock in the Mountain": <https://longnow.org/ideas/02011/06/16/clock-in-the-mountain>
