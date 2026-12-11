@@ -8,6 +8,10 @@ gem "webrick"
 gem "benchmark"
 gem "ostruct"
 
+# liquid 4 requires bigdecimal, a bundled gem since Ruby 3.4 that Bundler
+# only loads when the Gemfile names it.
+gem "bigdecimal"
+
 group :jekyll_plugins do
   gem "jekyll-feed"
   gem "jekyll-paginate"
