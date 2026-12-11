@@ -172,7 +172,7 @@ Notes:
 
 ## Dependencies to Keep in Mind
 
-- **Ruby 4.0** with the Bundler it ships (4.x) in CI; Ruby 3.3+ also builds locally. `benchmark` and `ostruct` are listed in the `Gemfile` because Ruby 4.0 no longer ships them as default gems (needed by `mini_magick`/`jekyll-favicon` and `jekyll-spaceship`).
+- **Ruby 4.0** with the Bundler it ships (4.x) in CI; Ruby 3.3+ also builds locally. `benchmark`, `ostruct` and `bigdecimal` are listed in the `Gemfile` because Ruby 4.0 no longer ships them as default gems (needed by `mini_magick`/`jekyll-favicon`, `jekyll-spaceship` and `liquid`).
 - **ImageMagick** is installed in CI by `pre_build_commands`; it may be needed locally if `jekyll-favicon` processes `favicon.jpg`.
 - External CDN-loaded assets (Mermaid, MathJax, Plotly, giscus) are loaded by the browser at runtime, not at build time.
 - The Content-Security-Policy `<meta>` in `_includes/head.html` allowlists every external host. Update it whenever a CDN dependency is added or changed (e.g. MathJax 4's speech worker needs `https://cdn.jsdelivr.net` in `connect-src`).
