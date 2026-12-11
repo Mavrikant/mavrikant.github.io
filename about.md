@@ -1,7 +1,7 @@
 ---
 title: About Me
 layout: page
-description: Senior Avionics Software Design Engineer
+description: Senior Avionics Software/Systems Design Engineer
 background: "/img/me-animated.webp"
 hero_position: "center 30%"
 permalink: /about/
@@ -14,7 +14,7 @@ locale: en_US
   <a href="{{ '/hakkimda/' | relative_url }}">Türkçe</a>
 </div>
 
-Hi, I'm **M. Serdar Karaman**. I live in Ankara, Türkiye, and work as a senior avionics software design engineer. I develop safety-critical software to DO-178C DAL A, the assurance level for software whose failure could be catastrophic. I started writing embedded software in 2016, while still at university, and I've been in avionics since 2019.
+Hi, I'm **M. Serdar Karaman**. I live in Ankara, Türkiye, and work as a [senior avionics software/systems design engineer](https://www.linkedin.com/in/mserdarkaraman/). I develop safety-critical software to DO-178C DAL A, the assurance level for software whose failure could be catastrophic. I started writing embedded software in 2016, while still at university, and I've been in avionics since 2019.
 
 Most of my days revolve around requirements, C code written to MISRA C, Xilinx Zynq-based hardware, ARINC 429 and MIL-STD-1553 buses, and the test automation that checks it all. I also write DO-178C plans, standards and design documents, review code and documents together with my teammates, and try to help interns and new engineers find their feet. Before my current role, I worked on cockpit display software for a helicopter, swarm-UAV simulation and management software, and a portable ECG device.
 

@@ -1,7 +1,7 @@
 ---
 title: Hakkımda
 layout: page
-description: Kıdemli Aviyonik Yazılım Tasarım Mühendisi
+description: Kıdemli Aviyonik Yazılım/Sistem Tasarım Mühendisi
 background: "/img/me-animated.webp"
 hero_position: "center 30%"
 permalink: /hakkimda/
@@ -13,7 +13,7 @@ lang: tr
   <a href="{{ '/hakkimda/' | relative_url }}" class="active">Türkçe</a>
 </div>
 
-Merhaba, ben **M. Serdar Karaman**. Ankara'da yaşıyor, kıdemli aviyonik yazılım tasarım mühendisi olarak çalışıyorum. DO-178C DAL A seviyesinde emniyet kritik yazılım geliştiriyorum; DAL A, hatalı çalışması felakete yol açabilecek yazılımlar için öngörülen güvence seviyesi. Gömülü yazılım yazmaya 2016'da, henüz üniversitedeyken başladım; 2019'dan beri de aviyonik alanındayım.
+Merhaba, ben **M. Serdar Karaman**. Ankara'da yaşıyor, [kıdemli aviyonik yazılım/sistem tasarım mühendisi](https://www.linkedin.com/in/mserdarkaraman/) olarak çalışıyorum. DO-178C DAL A seviyesinde emniyet kritik yazılım geliştiriyorum; DAL A, hatalı çalışması felakete yol açabilecek yazılımlar için öngörülen güvence seviyesi. Gömülü yazılım yazmaya 2016'da, henüz üniversitedeyken başladım; 2019'dan beri de aviyonik alanındayım.
 
 Günlerimin çoğu gereksinimler, MISRA C kurallarına göre yazılan C kodu, Xilinx Zynq tabanlı donanımlar, ARINC 429 ile MIL-STD-1553 veri yolları ve bunların hepsini sınayan test otomasyonu arasında geçiyor. DO-178C plan, standart ve tasarım dokümanlarını yazıyor, kodu ve dokümanları ekip arkadaşlarımla birlikte gözden geçiriyor, stajyerlere ve yeni başlayan mühendislere yol göstermeye çalışıyorum. Şu anki işimden önce bir helikopterin kokpit gösterge yazılımı, sürü İHA simülasyonu ile yönetim yazılımı ve taşınabilir bir EKG cihazı üzerinde çalıştım.
 
